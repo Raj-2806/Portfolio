@@ -1,12 +1,14 @@
+
 {
   "name": "portfolio",
   "version": "1.0.0",
-  "description": "Plain HTML + CSS + JavaScript. No build step, no dependencies, no paid services.",
+  "description": "Personal portfolio website",
   "main": "index.js",
   "scripts": {
-  "dev": "vite --open",
-  "build": "vite build"
-}
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
