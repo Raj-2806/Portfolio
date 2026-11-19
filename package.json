@@ -4,9 +4,9 @@
   "description": "Plain HTML + CSS + JavaScript. No build step, no dependencies, no paid services.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "vite --open"
-  },
+  "dev": "vite --open",
+  "build": "vite build"
+}
   "keywords": [],
   "author": "",
   "license": "ISC",
