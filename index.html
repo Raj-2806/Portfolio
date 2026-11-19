@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Rajganesh B — Portfolio</title>
+<meta name="description" content="Portfolio of Rajganesh B — Full Stack & AI Developer.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,800;0,900;1,300;1,400&family=Inter+Tight:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- RAJGANESH INTRO ANIMATION -->
+<div id="stage" aria-label="Portfolio intro">
+  <canvas id="dust"></canvas>
+  <div id="glow"></div>
+  <div id="word"></div>
+  <i id="stem"></i>
+  <i id="dot"></i>
+
+  <div id="sub">
+    <span>Full Stack &amp; AI/ML Developer</span>
+    <a class="pill" href="#contact">Contact</a>
+  </div>
+</div>
+
+<!-- MAIN PORTFOLIO NAVIGATION -->
+<header class="nav" id="nav">
+  <a class="brand" href="#home" id="brand"></a>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+  <nav id="links"></nav>
+</header>
+
+<!-- MAIN PORTFOLIO -->
+<section class="hero" id="home">
+  <canvas id="heroDust"></canvas>
+  
+
+  <div class="hero-bottom" id="heroBottom">
+    <div class="portfolio-orbit">
+        <h1 id="title" aria-label="Portfolio">&nbsp;</h1>
+    </div>
+
+    <div class="hero-row">
+      <p class="role">
+        <b id="roleBold"></b>
+        <i id="roleItalic"></i>
+      </p>
+
+      <div class="cta">
+        <a class="ico" href="#about" aria-label="Scroll">↙</a>
+        <a class="pill" href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <span class="handle" id="handle"></span>
+</section>
+
+<main id="sections"></main>
+
+<footer class="foot" id="foot"></footer>
+
+<!-- PORTFOLIO DATA AND FUNCTIONALITY -->
+<script src="js/data.js"></script>
+<script src="js/main.js?v=4"></script>
+
+<!-- YOUR ORIGINAL INTRO ANIMATION -->
+<script src="js/intro.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  emailjs.init({
+    publicKey: "K1tmqXIxRHzP0Fp4V",
+  });
+</script>
+
+</body>
+</html>
